@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Guild</title>
+
+  <!--Seting Favicon-->
+  <link rel="icon" sizes="16x16" href="images/fitness-muscular-man-rear-shot.jpg">
+  
+  <link rel="stylesheet" href="TheGuild-CSS.css">
+</head>
+<body>
+
+  <h1>Welcome to The Guild</h1>
+  <section class="info-collect">
+    <p>Please Fill in the candidate's information below</p>
+    <label for="name">Name</label>
+    <input type="text" placeholder="Name" class="js-name-input name-input">
+    <br>
+    
+    <label for="sex">Sex</label>
+    <select name="sex" id="sex" class="js-sex-dropdown sex-dropdown">
+      <option value=""></option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+    <br>
+
+    <label for="age">Age</label>
+    <input type="number" placeholder="age" class="js-age-input age-input">
+    <br>
+    
+    <button class="inquire-button">Inquire about classes</button>
+    
+    <button class="js-save-button save-button">Join</button>
+  </section>
+  <div class="js-warning"></div>
+  <br>
+  <a href="Card Display.html">View Members</a>
+  <br>
+  
+  <div class="js-ID-display display-case">
+
+  </div>
+
+  <script src="TheGuild-JS.js"></script>
+  
+</body>
+</html>
